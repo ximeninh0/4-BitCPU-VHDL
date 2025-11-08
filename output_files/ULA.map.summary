@@ -1,7 +1,7 @@
-Analysis & Elaboration Status : Successful - Thu Sep 11 12:01:00 2025
-Quartus Prime Version : 19.1.0 Build 670 09/22/2019 SJ Lite Edition
+Analysis & Synthesis Status : Failed - Tue Sep 30 18:29:23 2025
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
 Revision Name : ULA
-Top-level Entity Name : ULA
+Top-level Entity Name : CPU
 Family : Cyclone IV E
 Total logic elements : N/A until Partition Merge
     Total combinational functions : N/A until Partition Merge
